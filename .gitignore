@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environment variables
+.env
+.env.local
+
+# Data
+data/raw/*
+data/processed/*
+data/drone_imagery/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/drone_imagery/.gitkeep
+
+# Models
+models/checkpoints/*
+models/production/*
+models/onnx/*
+!models/checkpoints/.gitkeep
+!models/production/.gitkeep
+!models/onnx/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Test coverage
+htmlcov/
+.coverage
+.coverage.*
+.pytest_cache/
+.tox/
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Output files
+outputs/
+results/
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.gif
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# API uploads
+uploads/
+
+# Large files
+*.h5
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.pb
